@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "pause_on_travelling_load": true,
+  "restore_previous_speed": true,
+  "show_notifications": false,
+  "debug_log": false
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<ModData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <id>3748899747</id>
+  <mod>TravellingLoadPause</mod>
+  <title>Travelling Load Pause</title>
+  <tags>
+    <string>Gameplay</string>
+    <string>Utility</string>
+  </tags>
+  <visibility>0</visibility>
+  <lastUpdate xsi:nil="true" />
+</ModData>
